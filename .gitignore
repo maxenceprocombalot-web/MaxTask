@@ -45,3 +45,6 @@ yarn-error.log*
 # cerveau par le MCP. Elles contiennent le verbatim de Maxence : elles vont dans
 # `session_transcripts`, jamais dans le dépôt.
 .claude/sessions-en-attente/
+
+# Bruts de session en attente de dépôt dans le second cerveau : contiennent des échanges privés, jamais dans le dépôt (public)
+.claude/sessions-en-attente/
